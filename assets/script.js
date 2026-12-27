@@ -1,4 +1,4 @@
-  (function () {
+    (function () {
       const WA_NUMBER = '5493815819348';
       const header = document.getElementById('siteHeader');
       const waFloat = document.getElementById('waFloat');
@@ -6,7 +6,7 @@
       const brief = document.getElementById('caseBrief');
       const sendBtn = document.getElementById('sendWaBtn');
       const copyBtn = document.getElementById('copyPhoneBtn');
-      let selectedTopic = 'Derecho Civil';
+      let selectedTopic = 'Procesos civiles';
 
       // Estado sutil de scroll en cabecera y botón flotante
       const onScroll = () => {
@@ -74,6 +74,3 @@
         document.querySelectorAll('.reveal').forEach((el) => el.classList.add('is-in'));
       }
     })();
-
-
-    
